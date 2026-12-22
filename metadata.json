@@ -1,0 +1,6 @@
+{
+  "name": "DriveVault — Drive Folder Search & Batch Downloader",
+  "description": "Search subfolders like Notes and Assignments in real time, match single or multiple file codes, and download files directly from a linked Google Drive folder.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
